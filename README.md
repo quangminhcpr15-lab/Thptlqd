@@ -1,0 +1,2 @@
+# Thptlqd
+Giới thiệu trường 
